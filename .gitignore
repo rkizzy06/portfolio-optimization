@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.zip
+
+# downloaded prices (Yahoo doesn't allow sharing them)
+data/cache/
